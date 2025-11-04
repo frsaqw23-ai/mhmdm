@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", serif;
+  }
+
+  body {
+    background-color: rgb(68, 66, 87);
+  }
+
+
+  header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 2rem auto;
+      padding: 0 0.5rem;
+      max-width: 1200px;
+  }
+
+ .navigation ul{
+     display: flex;
+     list-style-type: none;
+     gap: 2rem;
+ }
+
+ .navigation a {
+     text-decoration: none;
+     color: black;
+ }
+
+ .navigation a:hover {
+     color: rgb(91, 124, 30);
+ }
+
+ hr{
+    opacity: 88%;
+    color: black;
+ }
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5rem auto;
+  max-width: 1200px;
+}
+
+.arrow {
+  position: absolute;
+  transform: translateX(-5.5rem) translateY(1.5rem);
+}
+
+.heroSub {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.name {
+  font-size: 3rem;
+  color: aquamarine;
+}
+
+.title {
+  font-size: 4rem;
+  color: antiquewhite;
+}
+
+.hireMe {
+  background-color: black;
+  color: bisque;
+  border-radius: 24px;
+  text-decoration: none;
+  padding: 0.5rem 1.5rem;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+
+.aboutMe {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5rem auto;
+  max-width: 1200px;
+  gap: 10rem;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.textTitle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 2rem;
+}
+
+.aboutName {
+    color: aqua;
+}
+
+.aboutTitle {
+    color: antiquewhite;
+}
+
+.aboutMePar {
+text-align: justify;
+color: antiquewhite(238, 238,238, 0.75);
+}
